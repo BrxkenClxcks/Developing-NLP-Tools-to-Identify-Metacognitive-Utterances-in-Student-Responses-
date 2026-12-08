@@ -1,0 +1,2 @@
+# Developing-NLP-Tools-to-Identify-Metacognitive-Utterances-in-Student-Responses-
+This study examines NLP methods for identifying metacognitive utterances in student STEM writing. These phrases express confidence, uncertainty, or awareness of reasoning (e.g., “I think” or “I know”). It compares classification, which assigns labels to utterances, and sequence labeling, which identifies the exact phrase spans in student responses.
